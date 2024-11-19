@@ -1,1 +1,0 @@
-A .nds file is the game file, so it is the file on a game cartrigde or anything of the sort. .nds stands for .Nintendo DS as that is the console on which they run. They can also be run on DS emulators.
