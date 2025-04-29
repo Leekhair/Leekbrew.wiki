@@ -5,4 +5,4 @@
 ## What is Homebrew?
     I like to call official Nintendo Licensed games, Office-brew, so Homebrew are the Games and Software you made at home.
 ## Is this safe?
-    Yes, I have tested every QR Code and Homebrew on my DSi and not once have I run into problems.
+    Yes, I have tested every QR Code and Homebrew on my DSi and any problems I find are always fixed before they go live.
